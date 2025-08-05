@@ -10,7 +10,7 @@
 
 `include "register.sv"
 `include "sram_define.sv"
-`include "axi4_define.sv"
+`include "axi4_define.svh"
 
 module mem_ctrl (
     axi4_if.slave axi4,

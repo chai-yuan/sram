@@ -8,7 +8,7 @@
 // MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
 // See the Mulan PSL v2 for more details.
 
-`include "axi4_define.sv"
+`include "axi4_define.svh"
 
 module addr_gen (
     input  logic [                     7:0] alen_i,

@@ -12,7 +12,7 @@
 `define INC_SRAM_TEST_SV
 
 `include "axi4_master.sv"
-`include "axi4_define.sv"
+`include "axi4_define.svh"
 
 class SRAMTest extends AXI4Master;
   string                 name;
@@ -20,8 +20,8 @@ class SRAMTest extends AXI4Master;
   virtual axi4_if.master axi4;
 
   extern function new(string name = "sram_test", virtual axi4_if.master axi4);
-  extern task automatic seq_wr_rd_test();
-  extern task automatic align_wr_rd_test();
+  extern task  seq_wr_rd_test();
+  extern task  align_wr_rd_test();
 endclass
 
 function SRAMTest::new(string name, virtual axi4_if.master axi4);

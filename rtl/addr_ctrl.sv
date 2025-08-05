@@ -9,7 +9,7 @@
 // See the Mulan PSL v2 for more details.
 
 `include "register.sv"
-`include "axi4_define.sv"
+`include "axi4_define.svh"
 
 module addr_ctrl (
     input  logic                        aclk_i,

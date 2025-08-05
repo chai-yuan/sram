@@ -9,7 +9,7 @@
 // See the Mulan PSL v2 for more details.
 
 `include "regfile.sv"
-`include "axi4_define.sv"
+`include "axi4_define.svh"
 
 // each sram block capacity is 4KB
 module axi4_sram_bpl #(
